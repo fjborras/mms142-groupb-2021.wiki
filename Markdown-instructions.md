@@ -16,7 +16,7 @@ Syntax highlighted code block
 
 **Bold** and _Italic_ and `Code` text
 
-[Link](url) and ![Image](src)
+[Google](www.google.com) and ![Satellite](https://www.collinsdictionary.com/images/thumb/satellite_180990509_250.jpg)
 For more details see Basic writing and formatting syntax.
 
 Jekyll Themes
